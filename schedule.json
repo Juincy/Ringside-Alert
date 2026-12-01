@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:31:10+00:00",
+ "updated": "2026-12-01T02:11:30+00:00",
  "shows": [
   {
    "id": "wwe-raw",
@@ -54,6 +54,15 @@
    "image": "raw",
    "network": "Netflix",
    "startsAt": "2027-01-04T20:00:00-05:00"
+  },
+  {
+   "id": "wwe-raw",
+   "company": "WWE",
+   "brand": "Raw",
+   "name": "Monday Night Raw",
+   "image": "raw",
+   "network": "Netflix",
+   "startsAt": "2027-01-11T20:00:00-05:00"
   },
   {
    "id": "wwe-nxt",
