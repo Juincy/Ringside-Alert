@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:07:05+00:00",
+ "updated": "2026-12-10T22:50:52+00:00",
  "shows": [
   {
    "id": "wwe-raw",
@@ -108,15 +108,6 @@
    "image": "nxt",
    "network": "The CW",
    "startsAt": "2027-01-19T20:00:00-05:00"
-  },
-  {
-   "id": "wwe-evolve",
-   "company": "WWE",
-   "brand": "Evolve",
-   "name": "WWE Evolve",
-   "image": "evolve",
-   "network": "Tubi",
-   "startsAt": "2026-12-09T20:00:00-05:00"
   },
   {
    "id": "wwe-evolve",
@@ -279,15 +270,6 @@
    "image": "smackdown",
    "network": "USA Network",
    "startsAt": "2027-01-15T20:00:00-05:00"
-  },
-  {
-   "id": "aew-dynamite",
-   "company": "AEW",
-   "brand": "Dynamite",
-   "name": "AEW Dynamite",
-   "image": "dynamite",
-   "network": "TBS / HBO Max",
-   "startsAt": "2026-12-09T20:00:00-05:00"
   },
   {
    "id": "aew-dynamite",
