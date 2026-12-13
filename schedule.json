@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:30:45+00:00",
+ "updated": "2026-12-13T21:42:33+00:00",
  "shows": [
   {
    "id": "wwe-raw",
@@ -540,15 +540,6 @@
    "image": "mlw",
    "network": "Tubi",
    "startsAt": "2027-01-21T20:00:00-05:00"
-  },
-  {
-   "id": "aaa",
-   "company": "AAA",
-   "brand": "AAA",
-   "name": "Lucha Libre AAA",
-   "image": "aaa",
-   "network": "Fox Deportes / YouTube",
-   "startsAt": "2026-12-12T22:00:00-05:00"
   },
   {
    "id": "aaa",
