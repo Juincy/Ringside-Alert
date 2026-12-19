@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:16:19+00:00",
+ "updated": "2026-12-19T12:14:07+00:00",
  "shows": [
   {
    "id": "wwe-raw",
@@ -594,15 +594,6 @@
    "image": "aaa",
    "network": "Fox Deportes / YouTube",
    "startsAt": "2027-01-23T22:00:00-05:00"
-  },
-  {
-   "id": "cmll-viernes",
-   "company": "CMLL",
-   "brand": "Viernes",
-   "name": "CMLL Viernes Espectacular",
-   "image": "cmll",
-   "network": "YouTube (CMLL)",
-   "startsAt": "2026-12-18T20:30:00-06:00"
   },
   {
    "id": "cmll-viernes",
