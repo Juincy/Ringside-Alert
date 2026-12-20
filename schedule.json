@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:21:50+00:00",
+ "updated": "2026-12-20T05:05:58+00:00",
  "shows": [
   {
    "id": "wwe-raw",
@@ -332,15 +332,6 @@
    "name": "AEW Collision",
    "image": "collision",
    "network": "TBS / HBO Max",
-   "startsAt": "2026-12-19T20:00:00-05:00"
-  },
-  {
-   "id": "aew-collision",
-   "company": "AEW",
-   "brand": "Collision",
-   "name": "AEW Collision",
-   "image": "collision",
-   "network": "TBS / HBO Max",
    "startsAt": "2026-12-26T20:00:00-05:00"
   },
   {
@@ -378,6 +369,15 @@
    "image": "collision",
    "network": "TBS / HBO Max",
    "startsAt": "2027-01-23T20:00:00-05:00"
+  },
+  {
+   "id": "aew-collision",
+   "company": "AEW",
+   "brand": "Collision",
+   "name": "AEW Collision",
+   "image": "collision",
+   "network": "TBS / HBO Max",
+   "startsAt": "2027-01-30T20:00:00-05:00"
   },
   {
    "id": "tna-impact",
@@ -548,15 +548,6 @@
    "name": "Lucha Libre AAA",
    "image": "aaa",
    "network": "Fox Deportes / YouTube",
-   "startsAt": "2026-12-19T22:00:00-05:00"
-  },
-  {
-   "id": "aaa",
-   "company": "AAA",
-   "brand": "AAA",
-   "name": "Lucha Libre AAA",
-   "image": "aaa",
-   "network": "Fox Deportes / YouTube",
    "startsAt": "2026-12-26T22:00:00-05:00"
   },
   {
@@ -594,6 +585,15 @@
    "image": "aaa",
    "network": "Fox Deportes / YouTube",
    "startsAt": "2027-01-23T22:00:00-05:00"
+  },
+  {
+   "id": "aaa",
+   "company": "AAA",
+   "brand": "AAA",
+   "name": "Lucha Libre AAA",
+   "image": "aaa",
+   "network": "Fox Deportes / YouTube",
+   "startsAt": "2027-01-30T22:00:00-05:00"
   },
   {
    "id": "cmll-viernes",
@@ -656,15 +656,6 @@
    "name": "NWA Powerrr",
    "image": "nwa",
    "network": "Comet TV / Tubi",
-   "startsAt": "2026-12-19T16:00:00-05:00"
-  },
-  {
-   "id": "nwa-powerrr",
-   "company": "NWA",
-   "brand": "Powerrr",
-   "name": "NWA Powerrr",
-   "image": "nwa",
-   "network": "Comet TV / Tubi",
    "startsAt": "2026-12-26T16:00:00-05:00"
   },
   {
@@ -711,16 +702,6 @@
    "image": "nwa",
    "network": "Comet TV / Tubi",
    "startsAt": "2027-01-30T16:00:00-05:00"
-  },
-  {
-   "id": "aew-worlds-end-2026",
-   "company": "AEW",
-   "brand": "PPV",
-   "name": "AEW Worlds End",
-   "image": "worldsend",
-   "network": "HBO Max / Prime Video / PPV",
-   "startsAt": "2026-12-19T20:00:00-05:00",
-   "type": "event"
   },
   {
    "id": "njpw-wrestle-kingdom-21",
