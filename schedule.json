@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:04:33+00:00",
+ "updated": "2026-12-24T06:10:02+00:00",
  "shows": [
   {
    "id": "wwe-raw",
@@ -116,15 +116,6 @@
    "name": "WWE Evolve",
    "image": "evolve",
    "network": "Tubi",
-   "startsAt": "2026-12-23T20:00:00-05:00"
-  },
-  {
-   "id": "wwe-evolve",
-   "company": "WWE",
-   "brand": "Evolve",
-   "name": "WWE Evolve",
-   "image": "evolve",
-   "network": "Tubi",
    "startsAt": "2026-12-30T20:00:00-05:00"
   },
   {
@@ -162,6 +153,15 @@
    "image": "evolve",
    "network": "Tubi",
    "startsAt": "2027-01-27T20:00:00-05:00"
+  },
+  {
+   "id": "wwe-evolve",
+   "company": "WWE",
+   "brand": "Evolve",
+   "name": "WWE Evolve",
+   "image": "evolve",
+   "network": "Tubi",
+   "startsAt": "2027-02-03T20:00:00-05:00"
   },
   {
    "id": "wwe-main-event",
@@ -278,15 +278,6 @@
    "name": "AEW Dynamite",
    "image": "dynamite",
    "network": "TBS / HBO Max",
-   "startsAt": "2026-12-23T20:00:00-05:00"
-  },
-  {
-   "id": "aew-dynamite",
-   "company": "AEW",
-   "brand": "Dynamite",
-   "name": "AEW Dynamite",
-   "image": "dynamite",
-   "network": "TBS / HBO Max",
    "startsAt": "2026-12-30T20:00:00-05:00"
   },
   {
@@ -324,6 +315,15 @@
    "image": "dynamite",
    "network": "TBS / HBO Max",
    "startsAt": "2027-01-27T20:00:00-05:00"
+  },
+  {
+   "id": "aew-dynamite",
+   "company": "AEW",
+   "brand": "Dynamite",
+   "name": "AEW Dynamite",
+   "image": "dynamite",
+   "network": "TBS / HBO Max",
+   "startsAt": "2027-02-03T20:00:00-05:00"
   },
   {
    "id": "aew-collision",
