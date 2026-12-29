@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:12:21+00:00",
+ "updated": "2026-12-29T19:59:50+00:00",
  "shows": [
   {
    "id": "wwe-raw",
@@ -721,16 +721,6 @@
    "image": "royalrumble",
    "network": "ESPN app",
    "startsAt": "2027-02-06T19:00:00-05:00",
-   "type": "event"
-  },
-  {
-   "id": "stardom-dream-queendom-2026",
-   "company": "Stardom",
-   "brand": "PPV",
-   "name": "Stardom Dream Queendom 2026",
-   "image": "stardom",
-   "network": "Stardom World",
-   "startsAt": "2026-12-29T17:00:00+09:00",
    "type": "event"
   }
  ]
